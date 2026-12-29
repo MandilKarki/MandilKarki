@@ -103,6 +103,19 @@ The evaluation dataset contains 24 labelled cases. The repository records an exp
 
 Interactive references and technical research accompany the project ecosystem, covering security operations architectures, agent harness design, threat-informed defense and AI assurance. The Relay documentation and Fusion repository document these resources; public editions should be released only after source, licensing, ownership and confidentiality review.
 
+## Technical research and manuscripts
+
+Independent, AI-assisted working manuscripts under author review. These are unpublished drafts, not peer-reviewed publications. Public manuscript and citation links will be added after verification and authorized release.
+
+| Manuscript | Research focus | Related engineering work |
+|---|---|---|
+| *Agent Harnesses: The Mycelium of Agentic Systems* | Runtime design, orchestration, memory, tool interfaces and evaluation | [Relay / SoCHarness](https://github.com/MandilKarki/SoCHarness), [MandilOS](#mandilos--model-independent-agent-control-plane) |
+| *Agentic Cybersecurity: Architectures, Attacks, Autonomous Defense, and Continuous Assurance* | Agent security boundaries, defensive architectures, evaluation and assurance | [Fusion](#fusion--unified-security-operations-research-platform), [Relay](#relay--agent-harness-and-ai-security-laboratory) |
+| *Data Security: From Information Flow to Agentic Privacy* | Information-flow security, DLP, privacy engineering and data-security governance | Enterprise data security and security automation |
+| *J-Lens and J-Space: Reading, Testing, and Auditing Model Representations* | Model interpretability, representation analysis and audit methodology | Applied AI research and evaluation |
+
+Publication records will distinguish reproducible experiments, research synthesis, proposed methods and unverified hypotheses. No employer endorsement or peer-review status is implied.
+
 ## Technical themes
 
 - Agent harness engineering and runtime abstraction
