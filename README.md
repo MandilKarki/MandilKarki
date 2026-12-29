@@ -45,6 +45,8 @@ An engineering and research environment for understanding, implementing, and com
 
 ## Research and Technical Explorations
 
+[**Technical research and manuscript portfolio →**](./PORTFOLIO.md#technical-research-and-manuscripts) — four independent working manuscripts on agent harnesses, agentic cybersecurity, data security and model interpretability (unpublished; under author review).
+
 - **Engineering Atlases:** Interactive technical resources and architectural explorations.
 - **Agentic Systems:** Execution models, agent coordination, evaluation and security boundaries.
 - **Cybersecurity AI:** Intelligent security automation and evidence-driven investigation.
