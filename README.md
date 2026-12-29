@@ -1,36 +1,54 @@
-<h1 align="center">Hi 👋, I'm Mandil Karki</h1>
-<h3 align="center">A passionate NLP Engineer, https://mandilkarki.github.io/ Time is the scarcest resource to a living being </h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mandilkarki&label=Profile%20views&color=0e75b6&style=flat" alt="mandilkarki" /> </p>
+# Mandil Karki
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mandilkarki" alt="mandilkarki" /></a> </p>
+**Senior AI & Cybersecurity Engineer**
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+Agentic AI · Agent Harness Engineering · AI Security · Applied Machine Learning
 
-- 🔭 I’m currently working on **Generative AI**
+Vancouver, British Columbia, Canada
 
-- 👯 I’m looking to collaborate on **LLMs and different domains**
--   🧠 Specializing in Multimodal LLMs
--   🎛️ Mastering LLMOps Prompt Engineering
--   🛠️ Focusing on LLM Fine-Tuning
--   🎤 Versed in Voice & Sound AI
--   📝 Proficient with Natural Language Processing
--   💬 Creating Conversational AI Interfaces
--   📊 Managing Complex Data Sets
--   🧮 Skilled in Tabular Data Algorithms
--   🌟 Embracing Technological Innovation
-- 🤝 I’m looking for **collaboration and synergy**
+I build intelligent systems that can reason over evidence, use tools, operate within explicit security boundaries, and be evaluated against meaningful outcomes. My background spans production machine learning, enterprise cybersecurity engineering, software architecture, and applied AI research.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## Featured Engineering Project
 
-<h3 align="left">Languages and Tools:</h3>
+### [Relay / SoCHarness](https://github.com/MandilKarki/SoCHarness) — Agent Harness & AI Security Laboratory
 
+An engineering and research environment for understanding, implementing, and comparing agent runtime architectures in security investigation workflows.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mandilkarki&show_icons=true&locale=en&layout=compact" alt="mandilkarki" /></p>
+- **Harness Architecture:** Twelve core components spanning execution loops, tools, policy, approvals, context, memory, observability and durable execution.
+- **Framework Research:** Comparative analysis of eleven agent frameworks across eight runtime mechanisms.
+- **Investigation Runtime:** Bounded tool execution, evidence citations, execution traces, session continuity and human-in-the-loop approval.
+- **Evaluation:** Ten labelled synthetic cybersecurity scenarios for evaluating investigation decisions, evidence grounding and resistance to malicious instructions.
+- **AI Security:** Application inventory, threat modelling, risk analysis and defensive control research.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mandilkarki&show_icons=true&locale=en" alt="mandilkarki" /></p>
+[Source Code](https://github.com/MandilKarki/SoCHarness) | [Deployed Application](https://socharness-mandil.fly.dev/)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mandilkarki&" alt="mandilkarki" /></p>
+## Engineering Focus
 
+| Domain | Expertise |
+|---|---|
+| Agentic AI | Agent harnesses, orchestration, MCP, RAG, context engineering |
+| AI Assurance | Evaluation, observability, guardrails, human approval |
+| Cybersecurity | DLP, SOAR, incident investigation, security governance |
+| ML Engineering | NLP, transformers, model training, inference and MLOps |
+| Infrastructure | Python, PostgreSQL, Docker, OpenShift, AWS and CI/CD |
+
+## Research and Technical Explorations
+
+- **Engineering Atlases:** Interactive technical resources and architectural explorations.
+- **Agentic Systems:** Execution models, agent coordination, evaluation and security boundaries.
+- **Cybersecurity AI:** Intelligent security automation and evidence-driven investigation.
+- **Scientific Computing:** Deep learning, satellite imagery and astronomical computing.
+- **Published Research:** Smoke Scene Detection from Satellite Imagery Using Deep Learning.
+
+## Professional Background
+
+Enterprise AI and cybersecurity engineering, production machine learning systems, and applied research.
+
+Postgraduate credential in Artificial Intelligence and Machine Learning.
+
+Bachelor's degree in Electronics and Communication Engineering.
+
+My interests lie at the intersection of reliable intelligent systems, AI security and scientific computing.
+
+[Explore My Repositories](https://github.com/MandilKarki?tab=repositories)
