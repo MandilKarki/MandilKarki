@@ -9,6 +9,16 @@ Vancouver, British Columbia, Canada
 
 I build intelligent systems that can reason over evidence, use tools, operate within explicit security boundaries, and be evaluated against meaningful outcomes. My background spans production machine learning, enterprise cybersecurity engineering, software architecture, and applied AI research.
 
+## Selected Engineering Projects
+
+[**Explore the engineering portfolio →**](./PORTFOLIO.md) — three technical case studies, architecture diagrams, evaluation methods and implementation boundaries.
+
+| Project | Engineering focus |
+|---|---|
+| [Relay](./PORTFOLIO.md#relay--agent-harness-and-ai-security-laboratory) | Agent runtimes, framework comparison, evidence grounding and AI security |
+| [Fusion](./PORTFOLIO.md#fusion--unified-security-operations-research-platform) | Unified security operations, durable jobs, MCP and policy-governed response (simulation) |
+| [MandilOS](./PORTFOLIO.md#mandilos--model-independent-agent-control-plane) | Model-independent agent control plane, declarative tools, memory and evaluation (PoC) |
+
 ## Featured Engineering Project
 
 ### [Relay / SoCHarness](https://github.com/MandilKarki/SoCHarness) — Agent Harness & AI Security Laboratory
@@ -21,7 +31,7 @@ An engineering and research environment for understanding, implementing, and com
 - **Evaluation:** Ten labelled synthetic cybersecurity scenarios for evaluating investigation decisions, evidence grounding and resistance to malicious instructions.
 - **AI Security:** Application inventory, threat modelling, risk analysis and defensive control research.
 
-[Source Code](https://github.com/MandilKarki/SoCHarness) | [Deployed Application](https://socharness-mandil.fly.dev/)
+[Source Code](https://github.com/MandilKarki/SoCHarness) | [Deployed Application](https://socharness-mandil.fly.dev/) (sign-in required)
 
 ## Engineering Focus
 
